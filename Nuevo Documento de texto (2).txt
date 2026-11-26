@@ -1,0 +1,9 @@
+Clase	Valor de Instr_Class
+Class_R	0000
+Class_Immediate	0001
+Class_Load	0010
+Class_Store	0011
+Class_Branch	0100
+Class_Jump	0101
+Class_JR	0110
+Class_Syscall	0111

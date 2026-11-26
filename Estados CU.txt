@@ -1,0 +1,15 @@
+Estado	Código	Función
+FETCH	0000	Leer instrucción de memoria
+DECODE	0001	Decodificar y leer registros
+R_EXEC	0010	Ejecutar instrucción tipo R
+I_EXEC	0011	Ejecutar operación inmediata
+ADDR_CALC	0100	Calcular dirección de memoria
+MEM_READ	0101	Leer dato de memoria
+MEM_WB	0110	Escribir dato leído en registro
+MEM_WRITE	0111	Escribir dato en memoria
+BRANCH	1000	Evaluar salto condicional
+JUMP	1001	Ejecutar salto directo
+JR	1010	Ejecutar salto mediante registro
+SYSCALL	1011	Ejecutar syscall
+HALTED	1100	Procesador detenido
+Go_Print 1101
